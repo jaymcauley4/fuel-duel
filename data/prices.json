@@ -2,13 +2,13 @@
   "sarnia": {
     "price_cad_cents_per_litre": 121.7,
     "station_name": "40 Fuel",
-    "fetched_at": "2026-12-30T13:51:14.459027+00:00"
+    "fetched_at": "2026-12-31T00:02:19.766412+00:00"
   },
   "port_huron": {
-    "price_usd_per_gallon": 3.55,
+    "price_usd_per_gallon": 3.45,
     "station_name": "Speedway",
-    "fetched_at": "2026-12-30T13:51:17.729870+00:00"
+    "fetched_at": "2026-12-31T00:02:23.390236+00:00"
   },
-  "updated_at": "2026-12-30T13:51:17.747848+00:00",
-  "fx_usd_cad": 1.436677
+  "updated_at": "2026-12-31T00:02:23.437884+00:00",
+  "fx_usd_cad": 1.441734
 }
